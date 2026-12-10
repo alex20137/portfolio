@@ -14,8 +14,8 @@ doc = docx.Document()
 section = doc.sections[0]
 section.page_width = Inches(8.27)   # 210 mm
 section.page_height = Inches(11.69) # 297 mm
-section.top_margin = Inches(0.35)
-section.bottom_margin = Inches(0.3)
+section.top_margin = Inches(0.3)
+section.bottom_margin = Inches(0.25)
 section.left_margin = Inches(0.4)
 section.right_margin = Inches(0.4)
 
@@ -33,7 +33,7 @@ def add_header(name, email, phone, linkedin_text):
     p_name.paragraph_format.line_spacing = 1.0
     r_name = p_name.add_run(name)
     r_name.font.name = 'Liberation Serif'
-    r_name.font.size = Pt(21)
+    r_name.font.size = Pt(20)
 
     p_contact = doc.add_paragraph()
     p_contact.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -57,7 +57,7 @@ def add_header(name, email, phone, linkedin_text):
 
 def add_section_title(title):
     p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(4.5)
+    p.paragraph_format.space_before = Pt(3)
     p.paragraph_format.space_after = Pt(1.5)
     p.paragraph_format.line_spacing = 1.0
     p.paragraph_format.keep_with_next = True
@@ -178,7 +178,6 @@ add_header("Alexandru Mihalcea-Calinescu", "alex.mihalcea12@gmail.com", "+40 722
 # EDUCATION
 add_section_title("EDUCATION")
 add_entry_heading("Università Bocconi", "Milan, Italy", "BSc in Economics, Management and Computer Science", "Sep 2026 - Present")
-add_bullet("BSQF (Quantitative Finance), Markets & Derivatives: regime-aware portfolio optimisation project (Dec 2026 - Present)")
 add_bullet("Member of BSML (Machine Learning) and Hephaestus (Applied AI)")
 
 add_entry_heading("Avenor College", "Bucharest, Romania", "A Levels, British Curriculum", "Jun 2026")
@@ -194,6 +193,9 @@ add_bullet("4+ years", bold_prefix="Academic Honour Roll: ")
 
 # WORK EXPERIENCE & PROJECTS
 add_section_title("WORK EXPERIENCE & PROJECTS")
+add_entry_heading("BSQF - Bocconi Students Quantitative Finance", "Milan, Italy", "Member, Markets & Derivatives Division", "Oct 2026 - Present")
+add_bullet("Joining a research team of up to six on regime-aware portfolio optimisation: how allocation should adapt to changing market conditions")
+
 add_entry_heading("BSML - Bocconi Students Machine Learning", "Milan, Italy", "Experiments & Robustness Lead - RL Trading Research Project", "Nov 2026 - Present")
 add_bullet("Lead the robustness work in a team of 5 testing whether PPO and DQN trading agents keep their backtest profits on unseen data (four ETFs, 33 time windows, 2009-2025)")
 add_bullet("Designed the test of how much look-ahead bias, random data splits and ignored trading costs inflate Sharpe ratios")
