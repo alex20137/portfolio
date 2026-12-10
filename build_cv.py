@@ -178,13 +178,12 @@ add_header("Alexandru Mihalcea-Calinescu", "alex.mihalcea12@gmail.com", "+40 722
 # EDUCATION
 add_section_title("EDUCATION")
 add_entry_heading("Università Bocconi", "Milan, Italy", "BSc in Economics, Management and Computer Science", "Sep 2026 - Present")
-add_bullet("BSQF (Quantitative Finance), Markets & Derivatives: regime-aware portfolio optimisation project (Dec 2026 - Present)")
-add_bullet("Also a member of BSML (Machine Learning) and Hephaestus (Applied AI)")
+add_bullet("BSQF (Quantitative Finance), Markets & Derivatives division: regime-aware portfolio optimisation project (Dec 2026 - Present)")
+add_bullet("Member of BSML (Machine Learning) and Hephaestus (Applied AI)")
 
 add_entry_heading("Avenor College", "Bucharest, Romania", "A Levels, British Curriculum", "Jun 2026")
 add_bullet("Economics (A), Mathematics (A), Computer Science (A), History (A), Extended Project Qualification (A)")
-add_bullet("IGCSE results: A*A*A*A*A*AAA(A)")
-add_bullet("SAT: 1500, 99th percentile (800 Reading and Writing, 700 Mathematics)")
+add_bullet("IGCSEs: A*A*A*A*A*AAA(A) | SAT: 1500, 99th percentile (800 Reading and Writing, 700 Mathematics)")
 
 # AWARDS & ACHIEVEMENTS
 add_section_title("AWARDS & ACHIEVEMENTS")
@@ -196,27 +195,27 @@ add_bullet("4+ years", bold_prefix="Academic Honour Roll: ")
 # WORK EXPERIENCE & PROJECTS
 add_section_title("WORK EXPERIENCE & PROJECTS")
 add_entry_heading("BSML - Bocconi Students Machine Learning", "Milan, Italy", "Experiments & Robustness Lead - RL Trading Research Project", "Nov 2026 - Present")
-add_bullet("Team of 5 testing whether a reinforcement-learning trading agent's backtest profits hold up on unseen data; PPO and DQN agents trained on four ETFs and tested over 33 time windows (2009-2025)")
-add_bullet("Designed the test of how much look-ahead bias, random data splits and ignored trading costs inflate Sharpe ratios")
-add_bullet("Found a flaw in the team's random-trader baseline that set the bar too high, and wrote the fix into the protocol")
+add_bullet("Lead robustness testing in a team of 5 evaluating whether reinforcement-learning trading strategies (PPO, DQN) generalise out of sample, across four ETFs and 33 test windows (2009-2025)")
+add_bullet("Designed experiments measuring how look-ahead bias, random data splits and omitted trading costs inflate Sharpe ratios")
+add_bullet("Identified a flaw in the random-trading benchmark that overstated the performance hurdle and revised the testing protocol")
 
-add_entry_heading("CBS Global Case Competition 2026", "Online", "Team of 4 - ROCKWOOL Denmark case", "Nov 2026")
-add_bullet("Top 25% of submissions with a 2027-2030 growth plan worth an extra €8.4m in revenue by 2030")
-add_bullet("Our idea: one salesperson follows each project from the architect to the builder's order, with an on-time delivery guarantee")
+add_entry_heading("CBS Global Case Competition 2026", "Online", "Team of 4 - ROCKWOOL Denmark Case", "Nov 2026")
+add_bullet("Ranked in the top 25% of submissions with a 2027-2030 growth strategy projecting €8.4m in additional revenue by 2030")
+add_bullet("Proposed a single account owner for each project from architect specification to contractor order, backed by a delivery guarantee")
 
 add_entry_heading("Katchy - TEF Ignition pre-accelerator", "Milan, Italy", "Co-founder", "Sep 2026 - Present")
-add_bullet("Our student startup, first built as FocusAid at the BAINSA Hackathon 2026; picked for TEF Ignition (Tech Europe Foundation)")
-add_bullet("Records lectures, then recaps whatever you missed while looking away (ADHD students are who we're testing with). Nothing is uploaded")
+add_bullet("Co-founded an AI learning startup, developed from a BAINSA Hackathon 2026 project (FocusAid) and selected for TEF Ignition")
+add_bullet("Developing an iOS app for students with ADHD that detects lapses in attention and summarises missed lecture content on-device")
 
 add_entry_heading("PwC Romania", "Bucharest, Romania", "M&A Intern - Corporate Finance", "Oct 2025")
 add_bullet("Researched 20+ companies across multiple industries, examining business models, market positioning and financial performance")
-add_bullet("Turned company research and analysis of trading comparables, precedent transaction multiples, historical trading data and financial statements into PowerPoint presentations for senior Corporate Finance team members")
+add_bullet("Synthesised company research and analysis of trading comparables, precedent transaction multiples, historical trading data and financial statements into PowerPoint presentations for senior Corporate Finance team members")
 
 add_entry_heading("Genpact", "Bucharest, Romania", "Operations Insight Programme", "Jun 2025")
-add_bullet("Talked with senior managers about how they handle invoicing, payables, payroll and suppliers")
+add_bullet("Reviewed order-to-cash, accounts payable, payroll and vendor management workflows with senior operations leaders")
 
 add_entry_heading("IB Cargo", "Bucharest, Romania", "Transportation and Logistics Insight Programme", "Jun 2024")
-add_bullet("Sat in with each department on transport, supply chain and logistics planning")
+add_bullet("Reviewed transport, supply-chain and logistics coordination workflows through sessions across departments")
 
 add_entry_heading("Eau de Web", "Bucharest, Romania", "Summer Intern - Software Development", "Jun 2023")
 add_bullet("Contributed to front-end development of a university-advisory platform, implementing UI components using HTML and CSS")
@@ -224,7 +223,9 @@ add_bullet("Contributed to front-end development of a university-advisory platfo
 # EXTRACURRICULAR ACTIVITIES
 add_section_title("EXTRACURRICULAR ACTIVITIES")
 add_entry_heading("Christmas Fair Organisation Team", "Bucharest, Romania", "Volunteer, Communications & Finance Coordinator", "2023 - 2026")
-add_bullet("First year I volunteered, the next I ran comms and sponsors, then I ran the budget")
+add_bullet("Managed the fair's budget and financial administration over a 4+ month planning cycle")
+add_bullet("Coordinated communications and sponsorship outreach for 4+ months in the preceding year")
+add_bullet("Progressed from event volunteer to two coordinator roles across three annual fairs")
 
 add_subheading("Additional Activities")
 add_bullet("Executive production for TEDx Avenor (2023); sponsorship team member for a 24-hour business challenge")
@@ -237,9 +238,9 @@ add_bullet("To What Extent Can Playing an Educational Game Help People Strugglin
 
 # SKILLS & INTERESTS
 add_section_title("SKILLS & INTERESTS")
-add_skill_line("Languages", "English and Romanian are both first languages (English is my stronger one; IELTS 8.5), Spanish B1 (DELE), some Portuguese, a bit of Italian")
-add_skill_line("Tech", "Python, some Excel; I set up local LLMs and coding agents (Ollama, OpenClaw, Antigravity)")
-add_skill_line("Interests", "Table football, table tennis, building my own PCs, Linux, European history")
+add_skill_line("Languages", "English (Native; IELTS 8.5), Romanian (Native), Spanish (DELE B1), Portuguese (Intermediate), Italian (Basic)")
+add_skill_line("Technical Skills", "Python (Intermediate), Excel (Basic), AI workflows, agent harnesses & local LLMs (Ollama, OpenClaw, Antigravity)")
+add_skill_line("Interests", "Table football, table tennis, custom PC building, open-source operating systems, European history")
 
 output_docx = "/Users/alexmih/portfolio/docs/Alexandru_Mihalcea_Calinescu_CV.docx"
 output_pdf = "/Users/alexmih/portfolio/docs/Alexandru_Mihalcea_Calinescu_CV.pdf"
